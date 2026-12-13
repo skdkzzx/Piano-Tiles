@@ -14,9 +14,7 @@
     "author": [
       {
         "name": "skdkzzx",
-        "author_url": "https://github.com/skdkzzx",
-        "bindABAccount": false
-        
+        "bindABAccount": true
       }
     ]
   },
@@ -24,19 +22,38 @@
   "downloads": {
     "xmb9": {
       "version": "3.0.0",
-      "file_name": "钢琴块9.rpk"
+      "file_name": "钢琴块9.rpk",
+      "versionCode": 1
     },
     "xmb9p": {
       "version": "3.0.0",
-      "file_name": "钢琴块9p.rpk"
+      "file_name": "钢琴块9p.rpk",
+      "versionCode": 1
     },
     "xmb10nfc": {
       "version": "3.0.0",
-      "file_name": "钢琴块10.rpk"
+      "file_name": "钢琴块10.rpk",
+      "versionCode": 1
     },
     "xmb10": {
       "version": "3.0.0",
-      "file_name": "钢琴块10.rpk"
+      "file_name": "钢琴块10.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "3.0.0",
+      "file_name": "downloads/fatex.gangqinkuai.zzx.release.3.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "3.0.0",
+      "file_name": "downloads/fatex.gangqinkuai.zzx.release.3.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "4.0.2",
+      "file_name": "downloads/fatex.gangqinkuai.zzx.debug.4.0.2.rpk",
+      "versionCode": 1
     }
   },
   "ext": {}
